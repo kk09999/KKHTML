@@ -3,61 +3,89 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Website</title>
-  <meta name="description" content="A simple personal website.">
+  <title>KK Gift Store</title>
+  <meta name="description" content="Gifts for birthdays, anniversaries, weddings, festivals and thank-yous.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="wrap site-header">
-    <a class="brand" href="#top">My Website</a>
-    <nav aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">KK Gift Store</a>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="occasions.html">Occasions</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="wrap hero">
-      <h1>Hello, and welcome.</h1>
-      <p>This is my corner of the web: who I am, what I'm working on, and how to reach me.</p>
-      <a class="button" href="#work">See my work</a>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Find a gift they'll remember.</h1>
+          <p>Small surprises and big gestures for birthdays, weddings, festivals and the days in between.</p>
+          <a class="button" href="shop.html">Shop all gifts</a>
+        </div>
+        <img src="images/hero.svg" alt="Two wrapped gift boxes with ribbon bows" width="520" height="480">
+      </div>
     </section>
 
-    <section class="wrap row" id="about">
-      <h2>About</h2>
-      <!-- Edit: replace with a few sentences about yourself -->
-      <p>Write a few sentences here about who you are, what you do, and what you care about.</p>
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Gifts to start with</h2>
+          <a href="shop.html">See all gifts</a>
+        </div>
+        <ul class="products">
+          <li data-for="birthday anniversary">
+            <img src="images/teddy.svg" alt="" width="400" height="400">
+            <h3>Teddy bear</h3>
+            <p>A soft bear with a bright bow tie.</p>
+            <p class="price">&#8377;699</p>
+          </li>
+          <li data-for="birthday anniversary festival thankyou">
+            <img src="images/chocolates.svg" alt="" width="400" height="400">
+            <h3>Chocolate box</h3>
+            <p>Six assorted chocolates, ready to share.</p>
+            <p class="price">&#8377;599</p>
+          </li>
+          <li data-for="anniversary festival thankyou">
+            <img src="images/candle.svg" alt="" width="400" height="400">
+            <h3>Scented candle</h3>
+            <p>A jar candle with a soft, warm scent.</p>
+            <p class="price">&#8377;499</p>
+          </li>
+          <li data-for="wedding festival">
+            <img src="images/hamper.svg" alt="" width="400" height="400">
+            <h3>Gift hamper</h3>
+            <p>A basket of treats for the whole family.</p>
+            <p class="price">&#8377;1499</p>
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <section class="wrap row" id="work">
-      <h2>Work</h2>
-      <!-- Edit: replace with your own projects -->
-      <ul class="projects">
-        <li>
-          <h3>Project one</h3>
-          <p>What it is, who it's for, and what you did.</p>
-        </li>
-        <li>
-          <h3>Project two</h3>
-          <p>What it is, who it's for, and what you did.</p>
-        </li>
-        <li>
-          <h3>Project three</h3>
-          <p>What it is, who it's for, and what you did.</p>
-        </li>
-      </ul>
-    </section>
-
-    <section class="wrap row" id="contact">
-      <h2>Contact</h2>
-      <!-- Edit: replace with your own contact address -->
-      <p>Say hello at <a href="mailto:you@example.com">you@example.com</a>.</p>
+    <section class="section tint">
+      <div class="wrap split">
+        <div class="stack">
+          <h2>Not sure what to give?</h2>
+          <p>Start with the occasion. We've grouped our gifts by the moment you're celebrating, so you can choose from a short list.</p>
+          <a class="button" href="occasions.html">Browse by occasion</a>
+        </div>
+        <img src="images/journal.svg" alt="" width="400" height="400" style="max-width: 20rem; justify-self: center">
+      </div>
     </section>
   </main>
 
-  <footer class="wrap">
-    <p>Built with plain HTML and CSS.</p>
+  <footer>
+    <div class="wrap">
+      <p>KK Gift Store</p>
+      <p><a href="contact.html">Contact us to order</a></p>
+    </div>
   </footer>
 </body>
 </html>

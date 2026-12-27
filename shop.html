@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop gifts | KK Gift Store</title>
+  <meta name="description" content="Browse mugs, candles, teddy bears, chocolates, hampers and more.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">KK Gift Store</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="occasions.html">Occasions</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="wrap">
+        <h1>Shop gifts</h1>
+        <p>Pick a favourite, then contact us to place your order.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="wrap">
+        <fieldset class="filters">
+          <legend>Show gifts for</legend>
+          <input type="radio" name="occasion" id="all" checked><label for="all">Everything</label>
+          <input type="radio" name="occasion" id="birthday"><label for="birthday">Birthday</label>
+          <input type="radio" name="occasion" id="anniversary"><label for="anniversary">Anniversary</label>
+          <input type="radio" name="occasion" id="wedding"><label for="wedding">Wedding</label>
+          <input type="radio" name="occasion" id="festival"><label for="festival">Festival</label>
+          <input type="radio" name="occasion" id="thankyou"><label for="thankyou">Thank you</label>
+        </fieldset>
+        <!-- Edit: replace these sample gifts and prices with your own.
+             data-for lists the occasions each gift appears under. -->
+        <ul class="products">
+          <li data-for="birthday thankyou">
+            <img src="images/mug.svg" alt="" width="400" height="400">
+            <h3>Heart mug</h3>
+            <p>A ceramic mug for the first cup of the day.</p>
+            <p class="price">&#8377;349</p>
+          </li>
+          <li data-for="anniversary festival thankyou">
+            <img src="images/candle.svg" alt="" width="400" height="400">
+            <h3>Scented candle</h3>
+            <p>A jar candle with a soft, warm scent.</p>
+            <p class="price">&#8377;499</p>
+          </li>
+          <li data-for="birthday anniversary">
+            <img src="images/teddy.svg" alt="" width="400" height="400">
+            <h3>Teddy bear</h3>
+            <p>A soft bear with a bright bow tie.</p>
+            <p class="price">&#8377;699</p>
+          </li>
+          <li data-for="birthday anniversary festival thankyou">
+            <img src="images/chocolates.svg" alt="" width="400" height="400">
+            <h3>Chocolate box</h3>
+            <p>Six assorted chocolates, ready to share.</p>
+            <p class="price">&#8377;599</p>
+          </li>
+          <li data-for="anniversary wedding">
+            <img src="images/frame.svg" alt="" width="400" height="400">
+            <h3>Photo frame</h3>
+            <p>A table frame for a favourite picture.</p>
+            <p class="price">&#8377;449</p>
+          </li>
+          <li data-for="wedding thankyou">
+            <img src="images/plant.svg" alt="" width="400" height="400">
+            <h3>Desk plant</h3>
+            <p>A small leafy plant in a simple pot.</p>
+            <p class="price">&#8377;399</p>
+          </li>
+          <li data-for="birthday thankyou">
+            <img src="images/journal.svg" alt="" width="400" height="400">
+            <h3>Journal</h3>
+            <p>A hardback notebook with an elastic band.</p>
+            <p class="price">&#8377;299</p>
+          </li>
+          <li data-for="wedding festival">
+            <img src="images/hamper.svg" alt="" width="400" height="400">
+            <h3>Gift hamper</h3>
+            <p>A basket of treats for the whole family.</p>
+            <p class="price">&#8377;1499</p>
+          </li>
+        </ul>
+        <p style="margin-top: 3rem"><a class="button" href="contact.html">Contact us to order</a></p>
+      </div>
+    </section>
+    <script>
+      // Preselect an occasion from links such as shop.html?for=birthday
+      const choice = document.getElementById(new URLSearchParams(location.search).get("for"));
+      if (choice && choice.name === "occasion") choice.checked = true;
+    </script>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>KK Gift Store</p>
+      <p><a href="contact.html">Contact us to order</a></p>
+    </div>
+  </footer>
+</body>
+</html>
